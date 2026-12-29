@@ -1,0 +1,73 @@
+Create one complete newly composed scientific journal diagram from the attached NEW BLANK LAYOUT-ONLY GUIDE. The neutral rectangles only reserve space. They are NOT scientific artwork, and most nested reserve borders must disappear. In the final image show only the real die enclosure, one main SM enclosure, four partition outlines and the specified resource shapes. The guide's upper/lower local-region rectangles and execution-row rectangles are INVISIBLE reserves, not additional frames. Entirely new artwork; no earlier illustration or outside reference applies.
+
+SCIENCE AND SCOPE
+Explain resources at external package memory, GPU die, one SM and four local SM partitions, showing identical resource structures repeated four times. HBM2 is outside the die. A single 40 MB L2 Cache bar inside the die spans a symbolic row of SMs. Three equal SM symbols and an ellipsis imply repetition without an exact SM population.
+Select only the first small SM and expand that whole SM into one large detail below. The TWO dashed arrowless guides are enlargement correspondence only, from that same selected tile's lower corners to the detail's upper corners. No dataflow, wires, arrows, buses or workflow.
+Within the enlarged SM, L1 Instruction Cache and the combined 192KB L1 Data Cache / Shared Memory are SM-wide common resources and span all four local partitions. The combined capacity belongs to one body. A centered compact set of exactly FOUR Tex marks sits below the bottom common body, inside the SM but outside ALL partition outlines. The Tex marks establish SM-level membership only, not dedicated ownership by individual partitions or identical access. Never align one Tex to each partition.
+Four partitions have the same local inventory and matching internal vertical levels. P1 is WIDER ONLY to accommodate full names inside its resource marks; it has no extra resources or special capability. Width has no physical or performance significance. P2-P4 are compressed copies of the same structure. No duplicate P1, detached detail, fifth partition, left annotation zone or leader lines.
+Each partition repeats four upper levels (L0 instruction cache, warp scheduler, dispatch unit, register file), then a separated TWO-DIMENSIONAL local execution field. That field has six categorical resource marks, arranged exactly THREE adjacent marks / ONE wide mark / TWO adjacent marks in three rows. Those six types are FP32, INT32, FP64; TENSOR CORE; LD/ST and SFU. Each mark names a TYPE, not a physical unit count, ratio, cycle or exclusive inventory. The same 3,1,2 geometry MUST occur in every one of the four partitions.
+Caption-only facts must stay off canvas: L2's two physical partitions, interconnect, register-file capacity, combined backing qualification, data/texture function, unit-count caveat and other context. No explanatory prose or new hardware grouping labels in the artwork.
+
+SELECTED EXPRESSION
+A handsome compact technical-paper diagram, portrait approximately 3:4, white canvas, intended 85 mm single-column width and readable at 321 px whole width. Crisp solid opaque flat pastels, precise fine consistent outlines, calm white gutters, Arial regular resource labels and modest bold key names. Give the main SM internals at least two thirds of total height; compact overview about top quarter, with a short clear guide corridor. No standalone title, caption, numbering, legend, decorative icons, shadows, gradients, texture, perspective or flow arrows.
+
+TOP OVERVIEW
+At upper left outside the die, a freestanding narrow tall neutral memory body with horizontal two-line label 40 GB then HBM2.
+Adjacent right, a thin gray die outline headed A100 (GA100 die), modest at its upper left. Inside it a full-width soft-blue 40 MB L2 Cache bar. Directly beneath, ONE row: deep-blue selected SM tile, light SM tile, horizontal …, light SM tile. All three tile bodies equal size. SM labels white on selected, dark on pale. No row enclosure or individual wires.
+Selected tile sits near the die's lower edge. In the short clear whitespace below, exactly two thin dashed blue ARROWLESS guides fan from this tile's lower left and lower right corners to the large detail's upper left and upper right corners. Neither guide touches another SM, L2 or memory.
+
+MAIN SM DETAIL
+One thin blue rectangle with a SMALL integrated deep-blue corner tab SM at the upper left matching the selected overview tile. White interior.
+Top: one full-width pale-gold L1 Instruction Cache body.
+Middle: EXACTLY FOUR upright partition outlines on the same top and bottom baselines. First intentionally wide, about 46% of row; each of the other three about 18%. Same height and aligned internal landmarks throughout. Thin gray partition outlines, white interiors, narrow consistent white channels. IDs above interiors: P1 (detail) in blue, then P2 P3 P4 in dark text. No other heading.
+Bottom, below ALL partition outlines: one full-width pale-gold body 192KB L1 Data Cache / Shared Memory, single capacity/body.
+Directly underneath that gold body, still inside SM but wholly outside every partition: a COMPACT CENTERED CONTIGUOUS SET of EXACTLY FOUR small neutral Tex rectangles, Tex Tex Tex Tex, total set roughly HALF the diagram width. Place these marks next to one another with tiny internal gaps; do NOT spread them across the full width and do NOT register one under each partition. No enclosing cluster frame or shared label. Close SM shortly below this set.
+
+IDENTICAL INTERNAL STRUCTURE IN EVERY PARTITION
+Upper resources, four separate flat bands at identical heights across P1-P4:
+1. Soft-blue square-corner storage strip.
+2. Pale-rose control band.
+3. A second separate pale-rose control band closely paired with row 2.
+4. A second soft-blue square-corner storage strip.
+The first two control bands must be distinguishable as two separate levels, with a thin white gap. Storage/control spacing may be larger for clear family separation.
+Only P1's WIDE bands carry full names INSIDE their own bodies: L0 Instruction Cache, Warp Scheduler, Dispatch Unit, Register File. Never put these labels outside their component. No callouts or leaders.
+P2, P3 and P4 show L0 in the first blue band and RF in the fourth blue band. Both pale-rose bands blank.
+
+Below each register file leave a little EXTRA WHITE SPACE, then create the clearly TWO-DIMENSIONAL execution field in each partition:
+FIRST execution row: THREE equal mint square-corner rectangles SIDE BY SIDE, separated by fine white gutters. In P1 these read FP32, INT32, FP64. In each of P2/P3/P4, the same THREE little adjacent rectangles are blank.
+SECOND execution row: ONE wide light-teal CHAMFERED block spanning the same internal width. In P1 this reads TENSOR CORE. In P2/P3/P4 it is blank.
+THIRD execution row: TWO adjacent short lavender bodies with a fine white gap. In P1 these read LD/ST and SFU. In P2/P3/P4 both bodies are blank.
+Thus each local field has exactly SIX separate bodies in a 3 + 1 + 2 arrangement. In ALL FOUR columns: three mint boxes, one chamfered teal block, two lavender boxes. Do not collapse the compressed columns' triples or pairs into a single bar. Do not stack six bodies in a vertical tower. No extra execution border, grid, internal symbols, small counts or dedicated field heading. All corresponding row centers align across P1-P4, with the same category shapes and color order.
+ALL full P1 labels must remain inside their matching component, large enough for comfortable reading at 321 px whole width. Names take priority over headings. No text except L0 and RF inside the compressed P2-P4 columns.
+
+COLOR
+Storage and L2: #D1DDEA fill, #004488 stroke.
+External memory and Tex: #F2F4F8 fill, #697077 stroke.
+Selected SM and main matching SM tab: #004488 with white type.
+Common gold bodies: #F9F0DA fill, #775500 stroke.
+Paired control bands: #F3E0E3 fill, #882255 stroke.
+Execution triple: #C7EAE0 fill, #006D50 stroke.
+Wide chamfered TENSOR CORE mark: #D9FBFB fill, #005D5D stroke.
+Last pair: #F6F2FF fill, #491D8B stroke.
+Partition outlines very thin gray. Regular dark #161616 type on light bodies. Preserve category shapes and memberships in grayscale. Flat solid fills, no gradients or texture.
+
+EXACT VISIBLE TEXT — PRINT ONLY THESE
+External memory, two lines: 40 GB / HBM2
+Die heading: A100 (GA100 die)
+L2: 40 MB L2 Cache
+Three overview tiles: SM / SM / SM
+One horizontal ellipsis: …
+Main detail corner tab: SM
+Top common body: L1 Instruction Cache
+Four group IDs: P1 (detail) / P2 / P3 / P4
+Four P1 upper bodies, in order: L0 Instruction Cache / Warp Scheduler / Dispatch Unit / Register File
+P1 execution first row, separate boxes: FP32 / INT32 / FP64
+P1 execution second row: TENSOR CORE
+P1 execution third row, separate bodies: LD/ST / SFU
+Within EACH of P2, P3, P4: L0 in first upper band, RF in fourth upper band; no other interior text.
+Bottom common body: 192KB L1 Data Cache / Shared Memory
+Below it, four neutral marks: Tex / Tex / Tex / Tex
+No other characters or descriptive copy.
+
+Deliver one complete new raster figure with all four local structures intact.
+

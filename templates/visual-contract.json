@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "page": 1,
+  "view_kind": "architecture_dataflow",
+  "required_ids": [
+    "scope",
+    "peer-a",
+    "peer-b",
+    "peer-c",
+    "focus"
+  ],
+  "label_policy": {
+    "max_words": 6,
+    "max_cjk_chars": 12
+  },
+  "allowed_long_labels": {},
+  "annotation_exceptions": {},
+  "palette": {
+    "scope.context": {
+      "meaning": "An identified context scope, not payload format or timing",
+      "fillColor": "#F0F2F4",
+      "strokeColor": "#68737D"
+    },
+    "peer.family": {
+      "meaning": "One peer resource family in this example; replace with actual meaning",
+      "fillColor": "#CDE3F2",
+      "strokeColor": "#286A96"
+    },
+    "activity.focus": {
+      "meaning": "The selected activity/site; does not imply new dedicated hardware",
+      "fillColor": "#F5DDB0",
+      "strokeColor": "#9C6214"
+    }
+  },
+  "style_bindings": [
+    {
+      "id": "scope",
+      "token": "scope.context",
+      "keys": [
+        "fillColor",
+        "strokeColor"
+      ]
+    },
+    {
+      "id": "peer-a",
+      "token": "peer.family",
+      "keys": [
+        "fillColor",
+        "strokeColor"
+      ]
+    },
+    {
+      "id": "peer-b",
+      "token": "peer.family",
+      "keys": [
+        "fillColor",
+        "strokeColor"
+      ]
+    },
+    {
+      "id": "peer-c",
+      "token": "peer.family",
+      "keys": [
+        "fillColor",
+        "strokeColor"
+      ]
+    },
+    {
+      "id": "focus",
+      "token": "activity.focus",
+      "keys": [
+        "fillColor",
+        "strokeColor"
+      ]
+    }
+  ],
+  "containments": [
+    {
+      "container": "scope",
+      "ids": [
+        "peer-a",
+        "peer-b",
+        "peer-c",
+        "focus"
+      ],
+      "tolerance": 0.5
+    }
+  ],
+  "alignments": [
+    {
+      "axis": "top",
+      "ids": [
+        "peer-a",
+        "peer-b",
+        "peer-c"
+      ],
+      "tolerance": 0.5
+    }
+  ],
+  "same_sizes": [
+    {
+      "dimension": "height",
+      "ids": [
+        "peer-a",
+        "peer-b",
+        "peer-c"
+      ],
+      "tolerance": 0.5
+    }
+  ],
+  "distributions": [
+    {
+      "axis": "x",
+      "ids": [
+        "peer-a",
+        "peer-b",
+        "peer-c"
+      ],
+      "tolerance": 0.5
+    }
+  ],
+  "color_policy": {
+    "mode": "semantic_color",
+    "overview_ids": [
+      "peer-a",
+      "peer-b",
+      "peer-c",
+      "focus"
+    ]
+  }
+}

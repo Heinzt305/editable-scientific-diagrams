@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="Electron" version="31.4.4">
+  <diagram id="paired-aliquots" name="Paired aliquot comparison">
+    <mxGraphModel grid="0" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="900" pageHeight="600" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="canvas" value="Canvas" parent="0" style="locked=1;" />
+        <mxCell id="1" value="Figure" parent="0" />
+        <mxCell id="white-background" value="" vertex="1" parent="canvas" style="shape=rectangle;strokeColor=none;fillColor=#FFFFFF;locked=1;editable=0;" connectable="0">
+          <mxGeometry as="geometry" x="0" y="0" width="900" height="600" />
+        </mxCell>
+        <mxCell id="sample-stem" edge="1" parent="1" source="sample" target="split-junction" style="noEdgeStyle=1;rounded=0;arcSize=11;html=0;strokeColor=#343A3F;strokeWidth=3.4;startArrow=none;endArrow=none;endFill=1;endSize=12;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="split-to-control" edge="1" parent="1" source="split-junction" target="control" style="noEdgeStyle=1;rounded=1;arcSize=11;html=0;strokeColor=#343A3F;strokeWidth=3.4;startArrow=none;endArrow=block;endFill=1;endSize=12;exitX=0.5;exitY=0.5;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="210" y="160" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="split-to-treated" edge="1" parent="1" source="split-junction" target="treated" style="noEdgeStyle=1;rounded=1;arcSize=11;html=0;strokeColor=#343A3F;strokeWidth=3.4;startArrow=none;endArrow=block;endFill=1;endSize=12;exitX=0.5;exitY=0.5;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="690" y="160" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="control-to-readout" edge="1" parent="1" source="control" target="control-readout" style="noEdgeStyle=1;rounded=0;arcSize=11;html=0;strokeColor=#004488;strokeWidth=3.4;startArrow=none;endArrow=block;endFill=1;endSize=12;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="treated-to-readout" edge="1" parent="1" source="treated" target="treated-readout" style="noEdgeStyle=1;rounded=0;arcSize=11;html=0;strokeColor=#775500;strokeWidth=3.4;startArrow=none;endArrow=block;endFill=1;endSize=12;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="paired-bracket" edge="1" parent="1" style="noEdgeStyle=1;rounded=0;arcSize=11;html=0;strokeColor=#343A3F;strokeWidth=3.4;startArrow=none;endArrow=none;endFill=1;endSize=12;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="210" y="497" as="sourcePoint" />
+            <mxPoint x="690" y="497" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="210" y="529" />
+              <mxPoint x="690" y="529" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="split-junction" value="" vertex="1" parent="1" style="shape=ellipse;strokeColor=none;fillColor=none;opacity=0;noLabel=1;">
+          <mxGeometry as="geometry" x="449.5" y="159.5" width="1" height="1" />
+        </mxCell>
+        <mxCell id="sample" value="Well-mixed sample" vertex="1" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=20;html=0;whiteSpace=nowrap;fillColor=#F2F4F8;strokeColor=#697077;strokeWidth=3.2;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Arial;fontSize=32;fontColor=#161616;fontStyle=1;">
+          <mxGeometry as="geometry" x="268" y="29" width="364" height="74" />
+        </mxCell>
+        <mxCell id="control" value="Control aliquot" vertex="1" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=20;html=0;whiteSpace=nowrap;fillColor=#D1DDEA;strokeColor=#004488;strokeWidth=3.2;align=center;verticalAlign=top;spacing=0;spacingTop=16;fontFamily=Arial;fontSize=32;fontColor=#161616;fontStyle=1;">
+          <mxGeometry as="geometry" x="30" y="214" width="360" height="102" />
+        </mxCell>
+        <mxCell id="control-condition" value="Vehicle only" vertex="1" parent="control" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=23;fontColor=#161616;fontStyle=0;spacing=0;resizable=0;rotatable=0;part=1;" connectable="0">
+          <mxGeometry as="geometry" x="0" y="54" width="360" height="34" />
+        </mxCell>
+        <mxCell id="treated" value="Treated aliquot" vertex="1" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=20;html=0;whiteSpace=nowrap;fillColor=#F9F0DA;strokeColor=#775500;strokeWidth=3.2;align=center;verticalAlign=top;spacing=0;spacingTop=16;fontFamily=Arial;fontSize=32;fontColor=#161616;fontStyle=1;">
+          <mxGeometry as="geometry" x="510" y="214" width="360" height="102" />
+        </mxCell>
+        <mxCell id="treated-condition" value="Same vehicle + active reagent" vertex="1" parent="treated" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=23;fontColor=#161616;fontStyle=0;spacing=0;resizable=0;rotatable=0;part=1;" connectable="0">
+          <mxGeometry as="geometry" x="0" y="54" width="360" height="34" />
+        </mxCell>
+        <mxCell id="control-readout" value="Control readout" vertex="1" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=20;html=0;whiteSpace=nowrap;fillColor=#D1DDEA;strokeColor=#004488;strokeWidth=3.2;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Arial;fontSize=32;fontColor=#161616;fontStyle=1;">
+          <mxGeometry as="geometry" x="62" y="420" width="296" height="58" />
+        </mxCell>
+        <mxCell id="treated-readout" value="Treated readout" vertex="1" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=20;html=0;whiteSpace=nowrap;fillColor=#F9F0DA;strokeColor=#775500;strokeWidth=3.2;align=center;verticalAlign=middle;spacing=0;spacingTop=0;fontFamily=Arial;fontSize=32;fontColor=#161616;fontStyle=1;">
+          <mxGeometry as="geometry" x="542" y="420" width="296" height="58" />
+        </mxCell>
+        <mxCell id="split-label" value="Equal-volume split" vertex="1" parent="1" style="text;html=0;whiteSpace=nowrap;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=23;fontColor=#343A3F;fontStyle=0;spacing=0;resizable=0;rotatable=0;" connectable="0">
+          <mxGeometry as="geometry" x="466" y="115" width="244" height="33" />
+        </mxCell>
+        <mxCell id="assay-context" value="Same assay type for both aliquots&#10;under matched readout conditions" vertex="1" parent="1" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=24;fontColor=#161616;fontStyle=0;spacing=0;resizable=0;rotatable=0;" connectable="0">
+          <mxGeometry as="geometry" x="235" y="335" width="430" height="62" />
+        </mxCell>
+        <mxCell id="comparison-label" value="Paired comparison" vertex="1" parent="1" style="text;html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=32;fontColor=#161616;fontStyle=1;spacing=0;resizable=0;rotatable=0;" connectable="0">
+          <mxGeometry as="geometry" x="280" y="537" width="340" height="41" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile>
+  <diagram id="main" name="Baseline correction">
+    <mxGraphModel page="1" pageScale="1" pageWidth="675" pageHeight="175">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="reading" value="" parent="1" style="group;" vertex="1">
+          <mxGeometry as="geometry" x="18" y="69" width="174" height="80" />
+        </mxCell>
+        <mxCell id="reading-body" value="" parent="reading" style="rounded=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#EBF2F6;strokeColor=#41626F;strokeWidth=1.2;fontFamily=Arial;fontSize=17;fontColor=#172D3D;" vertex="1">
+          <mxGeometry as="geometry" x="0" y="0" width="174" height="80" />
+        </mxCell>
+        <mxCell id="reading-label" value="Measured reading" parent="reading" style="text;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontColor=#172D3D;fontSize=17;fontStyle=1;align=center;verticalAlign=middle;spacing=0;" vertex="1">
+          <mxGeometry as="geometry" x="5" y="12" width="164" height="30" />
+        </mxCell>
+        <mxCell id="reading-detail" value="x" parent="reading" style="text;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontColor=#172D3D;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;spacing=0;" vertex="1">
+          <mxGeometry as="geometry" x="5" y="42" width="164" height="26" />
+        </mxCell>
+        <mxCell id="correction" value="" parent="1" style="group;" vertex="1">
+          <mxGeometry as="geometry" x="251" y="18" width="174" height="80" />
+        </mxCell>
+        <mxCell id="correction-body" value="" parent="correction" style="rounded=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#E1F2EF;strokeColor=#41626F;strokeWidth=1.2;fontFamily=Arial;fontSize=17;fontColor=#172D3D;" vertex="1">
+          <mxGeometry as="geometry" x="0" y="0" width="174" height="80" />
+        </mxCell>
+        <mxCell id="correction-label" value="Subtract baseline" parent="correction" style="text;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontColor=#172D3D;fontSize=17;fontStyle=1;align=center;verticalAlign=middle;spacing=0;" vertex="1">
+          <mxGeometry as="geometry" x="5" y="12" width="164" height="30" />
+        </mxCell>
+        <mxCell id="correction-detail" value="x − b₀" parent="correction" style="text;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontColor=#172D3D;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;spacing=0;" vertex="1">
+          <mxGeometry as="geometry" x="5" y="42" width="164" height="26" />
+        </mxCell>
+        <mxCell id="result" value="" parent="1" style="group;" vertex="1">
+          <mxGeometry as="geometry" x="484" y="18" width="174" height="80" />
+        </mxCell>
+        <mxCell id="result-body" value="" parent="result" style="rounded=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#EBF2F6;strokeColor=#41626F;strokeWidth=1.2;fontFamily=Arial;fontSize=17;fontColor=#172D3D;" vertex="1">
+          <mxGeometry as="geometry" x="0" y="0" width="174" height="80" />
+        </mxCell>
+        <mxCell id="result-label" value="Corrected reading" parent="result" style="text;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontColor=#172D3D;fontSize=17;fontStyle=1;align=center;verticalAlign=middle;spacing=0;" vertex="1">
+          <mxGeometry as="geometry" x="5" y="12" width="164" height="30" />
+        </mxCell>
+        <mxCell id="result-detail" value="y" parent="result" style="text;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontColor=#172D3D;fontSize=17;fontStyle=0;align=center;verticalAlign=middle;spacing=0;" vertex="1">
+          <mxGeometry as="geometry" x="5" y="42" width="164" height="26" />
+        </mxCell>
+        <mxCell id="reading-to-correction" source="reading" target="correction" parent="1" style="rounded=0;html=0;strokeWidth=2;strokeColor=#2E4E5C;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="222" y="109" />
+              <mxPoint x="222" y="58" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="correction-to-result" source="correction" target="result" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeWidth=2;strokeColor=#2E4E5C;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

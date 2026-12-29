@@ -1,0 +1,283 @@
+{
+  "width": 1200,
+  "height": 1600,
+  "regions": [
+    {
+      "id": "external-memory-reserve",
+      "x": 30,
+      "y": 30,
+      "width": 115,
+      "height": 285
+    },
+    {
+      "id": "die-overview",
+      "x": 185,
+      "y": 25,
+      "width": 985,
+      "height": 300
+    },
+    {
+      "id": "l2-reserve",
+      "parent_id": "die-overview",
+      "x": 215,
+      "y": 95,
+      "width": 925,
+      "height": 80
+    },
+    {
+      "id": "sm-row-reserve",
+      "parent_id": "die-overview",
+      "x": 215,
+      "y": 205,
+      "width": 925,
+      "height": 100
+    },
+    {
+      "id": "selected-sm-reserve",
+      "parent_id": "sm-row-reserve",
+      "x": 225,
+      "y": 210,
+      "width": 185,
+      "height": 90
+    },
+    {
+      "id": "peer-sm-reserve-1",
+      "parent_id": "sm-row-reserve",
+      "x": 460,
+      "y": 210,
+      "width": 185,
+      "height": 90
+    },
+    {
+      "id": "peer-sm-reserve-2",
+      "parent_id": "sm-row-reserve",
+      "x": 945,
+      "y": 210,
+      "width": 185,
+      "height": 90
+    },
+    {
+      "id": "sm-detail",
+      "x": 30,
+      "y": 420,
+      "width": 1140,
+      "height": 1150
+    },
+    {
+      "id": "top-common-bar",
+      "parent_id": "sm-detail",
+      "x": 60,
+      "y": 490,
+      "width": 1080,
+      "height": 80
+    },
+    {
+      "id": "partition-1",
+      "parent_id": "sm-detail",
+      "x": 65,
+      "y": 620,
+      "width": 480,
+      "height": 705
+    },
+    {
+      "id": "partition-2",
+      "parent_id": "sm-detail",
+      "x": 560,
+      "y": 620,
+      "width": 180,
+      "height": 705
+    },
+    {
+      "id": "partition-3",
+      "parent_id": "sm-detail",
+      "x": 755,
+      "y": 620,
+      "width": 180,
+      "height": 705
+    },
+    {
+      "id": "partition-4",
+      "parent_id": "sm-detail",
+      "x": 950,
+      "y": 620,
+      "width": 180,
+      "height": 705
+    },
+    {
+      "id": "bottom-common-bar",
+      "parent_id": "sm-detail",
+      "x": 60,
+      "y": 1370,
+      "width": 1080,
+      "height": 80
+    },
+    {
+      "id": "tex-cluster-reserve",
+      "parent_id": "sm-detail",
+      "x": 320,
+      "y": 1485,
+      "width": 560,
+      "height": 45
+    },
+    {
+      "id": "upper-local-reserve-1",
+      "parent_id": "partition-1",
+      "x": 75,
+      "y": 680,
+      "width": 460,
+      "height": 300
+    },
+    {
+      "id": "lower-local-reserve-1",
+      "parent_id": "partition-1",
+      "x": 75,
+      "y": 1020,
+      "width": 460,
+      "height": 280
+    },
+    {
+      "id": "lower-level-1-1",
+      "parent_id": "lower-local-reserve-1",
+      "x": 80,
+      "y": 1030,
+      "width": 450,
+      "height": 65
+    },
+    {
+      "id": "lower-level-1-2",
+      "parent_id": "lower-local-reserve-1",
+      "x": 80,
+      "y": 1120,
+      "width": 450,
+      "height": 70
+    },
+    {
+      "id": "lower-level-1-3",
+      "parent_id": "lower-local-reserve-1",
+      "x": 80,
+      "y": 1215,
+      "width": 450,
+      "height": 65
+    },
+    {
+      "id": "upper-local-reserve-2",
+      "parent_id": "partition-2",
+      "x": 570,
+      "y": 680,
+      "width": 160,
+      "height": 300
+    },
+    {
+      "id": "lower-local-reserve-2",
+      "parent_id": "partition-2",
+      "x": 570,
+      "y": 1020,
+      "width": 160,
+      "height": 280
+    },
+    {
+      "id": "lower-level-2-1",
+      "parent_id": "lower-local-reserve-2",
+      "x": 575,
+      "y": 1030,
+      "width": 150,
+      "height": 65
+    },
+    {
+      "id": "lower-level-2-2",
+      "parent_id": "lower-local-reserve-2",
+      "x": 575,
+      "y": 1120,
+      "width": 150,
+      "height": 70
+    },
+    {
+      "id": "lower-level-2-3",
+      "parent_id": "lower-local-reserve-2",
+      "x": 575,
+      "y": 1215,
+      "width": 150,
+      "height": 65
+    },
+    {
+      "id": "upper-local-reserve-3",
+      "parent_id": "partition-3",
+      "x": 765,
+      "y": 680,
+      "width": 160,
+      "height": 300
+    },
+    {
+      "id": "lower-local-reserve-3",
+      "parent_id": "partition-3",
+      "x": 765,
+      "y": 1020,
+      "width": 160,
+      "height": 280
+    },
+    {
+      "id": "lower-level-3-1",
+      "parent_id": "lower-local-reserve-3",
+      "x": 770,
+      "y": 1030,
+      "width": 150,
+      "height": 65
+    },
+    {
+      "id": "lower-level-3-2",
+      "parent_id": "lower-local-reserve-3",
+      "x": 770,
+      "y": 1120,
+      "width": 150,
+      "height": 70
+    },
+    {
+      "id": "lower-level-3-3",
+      "parent_id": "lower-local-reserve-3",
+      "x": 770,
+      "y": 1215,
+      "width": 150,
+      "height": 65
+    },
+    {
+      "id": "upper-local-reserve-4",
+      "parent_id": "partition-4",
+      "x": 960,
+      "y": 680,
+      "width": 160,
+      "height": 300
+    },
+    {
+      "id": "lower-local-reserve-4",
+      "parent_id": "partition-4",
+      "x": 960,
+      "y": 1020,
+      "width": 160,
+      "height": 280
+    },
+    {
+      "id": "lower-level-4-1",
+      "parent_id": "lower-local-reserve-4",
+      "x": 965,
+      "y": 1030,
+      "width": 150,
+      "height": 65
+    },
+    {
+      "id": "lower-level-4-2",
+      "parent_id": "lower-local-reserve-4",
+      "x": 965,
+      "y": 1120,
+      "width": 150,
+      "height": 70
+    },
+    {
+      "id": "lower-level-4-3",
+      "parent_id": "lower-local-reserve-4",
+      "x": 965,
+      "y": 1215,
+      "width": 150,
+      "height": 65
+    }
+  ]
+}

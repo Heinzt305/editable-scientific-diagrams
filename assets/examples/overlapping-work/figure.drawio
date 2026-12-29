@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile>
+  <diagram id="main" name="Overlapping acquisition and analysis">
+    <mxGraphModel page="1" pageScale="1" pageWidth="565" pageHeight="238">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="overlap" value="" parent="1" style="rounded=0;strokeColor=none;fillColor=#E1F2EF;" vertex="1">
+          <mxGeometry as="geometry" x="260" y="33" width="112" height="151" />
+        </mxCell>
+        <mxCell id="overlap-label" value="Overlap" parent="1" style="text;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontColor=#172D3D;fontSize=15;fontStyle=1;align=center;verticalAlign=middle;spacing=0;" vertex="1">
+          <mxGeometry as="geometry" x="260" y="8" width="112" height="26" />
+        </mxCell>
+        <mxCell id="row-a" value="Acquire" parent="1" style="text;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontColor=#172D3D;fontSize=17;fontStyle=1;align=left;verticalAlign=middle;spacing=0;" vertex="1">
+          <mxGeometry as="geometry" x="8" y="55" width="96" height="38" />
+        </mxCell>
+        <mxCell id="row-b" value="Analyze" parent="1" style="text;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontColor=#172D3D;fontSize=17;fontStyle=1;align=left;verticalAlign=middle;spacing=0;" vertex="1">
+          <mxGeometry as="geometry" x="8" y="115" width="96" height="38" />
+        </mxCell>
+        <mxCell id="acquire" value="Sample B" parent="1" style="rounded=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#BFD5E2;strokeColor=#41626F;strokeWidth=1.2;fontFamily=Arial;fontSize=17;fontColor=#172D3D;" vertex="1">
+          <mxGeometry as="geometry" x="115" y="55" width="257" height="38" />
+        </mxCell>
+        <mxCell id="analyze" value="Sample A" parent="1" style="rounded=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#A5D1C7;strokeColor=#41626F;strokeWidth=1.2;fontFamily=Arial;fontSize=17;fontColor=#172D3D;" vertex="1">
+          <mxGeometry as="geometry" x="260" y="115" width="253" height="38" />
+        </mxCell>
+        <mxCell id="axis" parent="1" edge="1" style="strokeWidth=1.5;strokeColor=#2E4E5C;endArrow=block;endFill=1;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="115" y="183" />
+            <mxPoint as="targetPoint" x="513" y="183" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="time" value="Time" parent="1" style="text;html=0;fillColor=none;strokeColor=none;fontFamily=Arial;fontColor=#172D3D;fontSize=15;fontStyle=0;align=right;verticalAlign=middle;spacing=0;" vertex="1">
+          <mxGeometry as="geometry" x="419" y="187" width="92" height="27" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

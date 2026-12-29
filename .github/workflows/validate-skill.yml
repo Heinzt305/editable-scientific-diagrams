@@ -1,0 +1,22 @@
+name: Validate Skill
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-skill:
+    runs-on: windows-2022
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -B scripts/validate_public.py skill
+        env:
+          PYTHONUTF8: '1'

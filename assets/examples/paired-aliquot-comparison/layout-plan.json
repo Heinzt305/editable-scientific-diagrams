@@ -1,0 +1,48 @@
+{
+  "width": 1536,
+  "height": 1024,
+  "regions": [
+    {
+      "id": "source",
+      "x": 508,
+      "y": 72,
+      "width": 520,
+      "height": 132
+    },
+    {
+      "id": "control-condition",
+      "x": 150,
+      "y": 352,
+      "width": 454,
+      "height": 166
+    },
+    {
+      "id": "treated-condition",
+      "x": 932,
+      "y": 352,
+      "width": 454,
+      "height": 166
+    },
+    {
+      "id": "control-readout",
+      "x": 172,
+      "y": 676,
+      "width": 410,
+      "height": 114
+    },
+    {
+      "id": "treated-readout",
+      "x": 954,
+      "y": 676,
+      "width": 410,
+      "height": 114
+    },
+    {
+      "id": "paired-comparison",
+      "x": 551,
+      "y": 882,
+      "width": 434,
+      "height": 72
+    }
+  ]
+}

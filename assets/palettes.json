@@ -1,0 +1,220 @@
+{
+  "version": "p02-role-separated-1",
+  "schema_version": 2,
+  "canvas": "#FFFFFF",
+  "text": "#161616",
+  "secondary_text": "#525252",
+  "neutral": {
+    "fill": "#F2F4F8",
+    "stroke": "#697077",
+    "accent": "#343A3F",
+    "on_accent": "#FFFFFF",
+    "guide": "#C1C7CD"
+  },
+  "roles": {
+    "fill": "Regular labelled surface; use global dark text.",
+    "stroke": "Object outline and normal connector/arrow; also outlines an accent surface.",
+    "accent": "Local active/selected/key area, strip or short badge; light accents retain the stroke boundary.",
+    "on_accent": "Foreground for text on this accent surface."
+  },
+  "sources": {
+    "ibm-diagrams": {
+      "title": "IBM Design Language — Technical diagrams / Color",
+      "url": "https://www.ibm.com/design/language/infographics/technical-diagrams/design/#color",
+      "use": "Separate content fill, outline/connector and local emphasis."
+    },
+    "ibm-color": {
+      "title": "IBM Design Language — Color specifications",
+      "url": "https://www.ibm.com/design/language/color/",
+      "use": "Published tonal swatches and shared neutrals."
+    },
+    "tol": {
+      "title": "Paul Tol’s Notes — Qualitative colour schemes",
+      "url": "https://sronpersonalpages.nl/~pault/",
+      "use": "Pale, Bright, Dark, Medium-contrast and High-contrast values, combined here by role."
+    },
+    "okabe-ito": {
+      "title": "Okabe & Ito — Color Universal Design",
+      "url": "https://jfly.uni-koeln.de/color/",
+      "use": "Chromatic accents; tints, darker strokes and grey are project adaptations."
+    }
+  },
+  "palettes": [
+    {
+      "id": "ibm-structure",
+      "label": "IBM · 结构层级",
+      "use": "Resource or mechanism families in architecture/dataflow; choose the required subset.",
+      "use_zh": "适合结构、资源分组与数据流；保持同色身份，局部强调。",
+      "sources": [
+        "ibm-diagrams",
+        "ibm-color"
+      ],
+      "adaptation": "Published IBM tonal swatches: light fills, deep outlines and local accent surfaces.",
+      "colors": [
+        {
+          "id": "blue",
+          "fill": "#EDF5FF",
+          "stroke": "#0043CE",
+          "accent": "#0F62FE",
+          "on_accent": "#FFFFFF"
+        },
+        {
+          "id": "teal",
+          "fill": "#D9FBFB",
+          "stroke": "#005D5D",
+          "accent": "#007D79",
+          "on_accent": "#FFFFFF"
+        },
+        {
+          "id": "purple",
+          "fill": "#F6F2FF",
+          "stroke": "#491D8B",
+          "accent": "#8A3FFC",
+          "on_accent": "#FFFFFF"
+        }
+      ]
+    },
+    {
+      "id": "tol-soft",
+      "label": "Tol · 内容色块",
+      "use": "Labelled matrix tiles, buffers and grouped content, with readable dark text.",
+      "use_zh": "适合带字色块、矩阵与缓冲区；填充更明确，文字保持深色。",
+      "sources": [
+        "tol"
+      ],
+      "adaptation": "Pale fills paired by hue with published Dark/Bright/Medium-contrast values; the role combination is adapted here.",
+      "colors": [
+        {
+          "id": "blue",
+          "fill": "#AACCEE",
+          "stroke": "#2255AA",
+          "accent": "#4477AA",
+          "on_accent": "#FFFFFF"
+        },
+        {
+          "id": "green",
+          "fill": "#BBDDBB",
+          "stroke": "#006644",
+          "accent": "#228833",
+          "on_accent": "#000000"
+        },
+        {
+          "id": "sand",
+          "fill": "#EEEEBB",
+          "stroke": "#775500",
+          "accent": "#997700",
+          "on_accent": "#000000"
+        },
+        {
+          "id": "rose",
+          "fill": "#FFBBCC",
+          "stroke": "#882255",
+          "accent": "#CC4466",
+          "on_accent": "#000000"
+        }
+      ]
+    },
+    {
+      "id": "tol-contrast",
+      "label": "Tol · 重点对照",
+      "use": "A few major participants, conditions or contrasted mechanisms; colours do not prescribe good/bad meanings.",
+      "use_zh": "适合少量主对象或机制对照；重点色面的语义由当前图定义。",
+      "sources": [
+        "tol"
+      ],
+      "adaptation": "Original High-contrast accents; 18% accent/white fill tints. Gold/rose outlines use published Dark/Muted values.",
+      "colors": [
+        {
+          "id": "blue",
+          "fill": "#D1DDEA",
+          "stroke": "#004488",
+          "accent": "#004488",
+          "on_accent": "#FFFFFF"
+        },
+        {
+          "id": "gold",
+          "fill": "#F9F0DA",
+          "stroke": "#775500",
+          "accent": "#DDAA33",
+          "on_accent": "#000000"
+        },
+        {
+          "id": "rose",
+          "fill": "#F3E0E3",
+          "stroke": "#882255",
+          "accent": "#BB5566",
+          "on_accent": "#000000"
+        }
+      ]
+    },
+    {
+      "id": "categorical-eight",
+      "label": "类别色 · Okabe–Ito + 中性",
+      "use": "Repeated category identities across views; use needed classes with labels/positions.",
+      "use_zh": "适合跨视图类别身份；按需取子集，以标签和位置配合区分。",
+      "sources": [
+        "okabe-ito",
+        "ibm-color"
+      ],
+      "adaptation": "Seven Okabe–Ito chromatic accents plus neutral grey; 22% accent/white fills and darker project outlines.",
+      "colors": [
+        {
+          "id": "blue",
+          "fill": "#C7E0EE",
+          "stroke": "#00539A",
+          "accent": "#0072B2",
+          "on_accent": "#FFFFFF"
+        },
+        {
+          "id": "orange",
+          "fill": "#FAEAC7",
+          "stroke": "#936600",
+          "accent": "#E69F00",
+          "on_accent": "#000000"
+        },
+        {
+          "id": "green",
+          "fill": "#C7EAE0",
+          "stroke": "#006D50",
+          "accent": "#009E73",
+          "on_accent": "#000000"
+        },
+        {
+          "id": "purple",
+          "fill": "#F4E2EC",
+          "stroke": "#8F4E73",
+          "accent": "#CC79A7",
+          "on_accent": "#000000"
+        },
+        {
+          "id": "sky",
+          "fill": "#DAEEFA",
+          "stroke": "#247AAB",
+          "accent": "#56B4E9",
+          "on_accent": "#000000"
+        },
+        {
+          "id": "vermilion",
+          "fill": "#F6DCC7",
+          "stroke": "#994400",
+          "accent": "#D55E00",
+          "on_accent": "#000000"
+        },
+        {
+          "id": "yellow",
+          "fill": "#FCF9D5",
+          "stroke": "#807700",
+          "accent": "#F0E442",
+          "on_accent": "#000000"
+        },
+        {
+          "id": "gray",
+          "fill": "#DFDFDF",
+          "stroke": "#525252",
+          "accent": "#6F6F6F",
+          "on_accent": "#FFFFFF"
+        }
+      ]
+    }
+  ]
+}

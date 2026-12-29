@@ -1,0 +1,9 @@
+{
+  "width": 1286,
+  "height": 680,
+  "regions": [
+    { "id": "region-a", "x": 48, "y": 122, "width": 390, "height": 394 },
+    { "id": "region-b", "x": 550, "y": 68, "width": 350, "height": 520 },
+    { "id": "region-c", "x": 928, "y": 144, "width": 322, "height": 428 }
+  ]
+}

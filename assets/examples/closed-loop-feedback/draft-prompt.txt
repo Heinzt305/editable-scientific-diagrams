@@ -1,0 +1,27 @@
+Scientific consistency
+Edit the supplied blank layout-only guide into one complete original scientific flowchart. The guide is a disposable arrangement reference, not finished art: replace all four neutral rectangular reserves with the specified real shapes, leaving no visible guide boxes. Preserve the supported teaching procedure. A single same illustrative setup has a fixed target and fixed tolerance throughout. Each measurement computes the current deviation magnitude d anew from the current reading, d = |reading − target|. Only that measurement feeds the decision. If d > tolerance, adjust the same setup, then return to measurement; adjustment alone never establishes success. If d ≤ tolerance, including equality, accept the current result and stop. Do not invent numerical values, units, instruments, adjustment rules, guarantees of convergence, extra stages, extra connections or extra visible wording. The illustrative scope and fixed target/tolerance belong in the external caption, not inside this image.
+
+Selected visual expression
+Create a compact, polished, restrained flat vector-like flowchart on an opaque pure white canvas, approximately 5:4, close to the supplied 1000 × 800 layout. The supplied PNG is a BLANK LAYOUT-ONLY GUIDE TO REPLACE, not a scientific source or a visual style to trace. It reserves only four bodies and empty routing space. Upper measurement and central decision are aligned slightly right of center at about x=540. Measurement is a modestly rounded wide rectangle centered around (540,140), width about 400 and height 150, pale neutral gray fill and a strong charcoal edge. Its primary label is above a separate magnitude formula. A single charcoal vertical downward arrow runs from the bottom center of measurement to the top tip of the central white diamond centered around (540,390), about 260 wide and 190 high, with strong charcoal edges and Check d centered inside. Leave generous breathing room around formula and arrows.
+
+There are precisely FOUR directed connections, each with exactly one CLOSED TRIANGULAR arrowhead at its destination:
+1. Measurement bottom → decision top, charcoal vertical arrow.
+2. Decision LEFT tip → adjustment TOP, dark ochre #775500 elbow arrow. First run horizontally LEFT from the left diamond tip, then DOWN to the top center of the left outcome near (280,662). Put the horizontal condition d > tolerance ABOVE the left horizontal branch, clearly outside the diamond, well separated from the outer return. Do not add an arrowhead on the horizontal section.
+3. Decision RIGHT tip → terminal TOP, dark blue #004488 elbow arrow. First run horizontally RIGHT from the right diamond tip, then DOWN to the top center of the right outcome near (805,662). Put d ≤ tolerance horizontally ABOVE this right horizontal branch, clearly outside the diamond and not on the diamond boundary. Do not add an arrowhead on the horizontal section.
+4. Adjustment LEFT side → measurement LEFT side, one continuous dark ochre #775500 OUTER RETURN. Exit the adjustment left midpoint toward the left margin, turn UP in the wide outer gutter around x=65, then turn RIGHT at the measurement mid-height and terminate with a single right-pointing closed triangle touching the measurement's LEFT edge. This return MUST enter measurement, never the diamond; it must stay clear of the left branch condition and all other routes.
+
+The left outcome is a mildly rounded action rectangle centered near (280,662), approximately 270 × 145, with pale gold #F9F0DA fill and dark ochre #775500 edge. Its exact label is wrapped onto two centered lines, Adjust the / same setup. The right outcome is a horizontal pill centered near (805,662), about 300 × 145, with pale blue #D1DDEA fill and dark blue #004488 edge. Its exact label is wrapped onto two centered lines, Accept result / and stop. The terminal has ONLY its incoming arrow and no outgoing path. All text is dark #161616 on light surfaces, English Arial or visually faithful Arial sans serif. Use consistent line weight, balanced margins, neat joints, crisp flat fills, no gradients, no shadows, no texture. Shape, labels and endpoints must preserve meaning in grayscale. Keep all six text groups legible when the entire figure is scaled to 321 px wide: essential typography effectively 11–14 px at that size, roughly 34–44 px on a 1000 px canvas. Use a clear but restrained hierarchy. Allow incidental geometric refinement to improve clearance and fit without changing the four-body organization, colors, endpoints or explanation.
+
+Intended visible text
+Render ONLY the following six verbatim English groups, with the stated line breaks in the two lower actions:
+Measure the setup
+d = |reading − target|
+Check d
+d > tolerance
+d ≤ tolerance
+Adjust the
+same setup
+Accept result
+and stop
+
+The first label and its formula form the measurement's single text group. Use two actual vertical bars around reading − target and a real mathematical minus (−), not a hyphen. Ensure the greater-than sign (>) on the left and inclusive less-than-or-equal sign (≤) on the right are visibly correct. Do not render section headings, numbers, extra title, legend, caption, symbols or icons.

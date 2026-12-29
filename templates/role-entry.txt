@@ -1,0 +1,2 @@
+This is an internal scientific-figure role assignment. Begin by reading only the role assignment below. A first assignment uses a fresh session without parent conversation history. A resumed worker may use its prior authorized context under the current assignment. Follow the named methods and read/write scope even in a shared workspace. Internal worker creation and assignment belong to the controller. For image work use only the host capability expressly authorized in the assignment and applicable tooling record. Host and system instructions remain authoritative.
+{TASK_PATH}

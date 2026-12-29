@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="Electron" version="32.6.10" type="device">
+  <diagram id="closed-loop-native-n" name="Closed-loop feedback">
+    <mxGraphModel dx="1000" dy="800" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="800" math="0" shadow="0" background="#FFFFFF" adaptiveColors="none">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="canvas-background" value="" style="shape=rectangle;fillColor=#FFFFFF;strokeColor=none;connectable=0;locked=1;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1000" height="800" as="geometry" />
+        </mxCell>
+        <mxCell id="measurement" value="" style="html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#161616;strokeWidth=5;shadow=0;glass=0;gradientColor=none;rounded=1;absoluteArcSize=1;fillColor=#F2F4F8;strokeColor=#343A3F;arcSize=30;" vertex="1" parent="1">
+          <mxGeometry x="245" y="42.5" width="570" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="measurement-title" value="Measure the setup" style="text;html=0;whiteSpace=nowrap;overflow=visible;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#161616;spacing=0;strokeColor=none;fillColor=none;fontSize=42;fontStyle=1;" vertex="1" parent="measurement">
+          <mxGeometry x="15" y="18" width="540" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="measurement-formula" value="d = |reading − target|" style="text;html=0;whiteSpace=nowrap;overflow=visible;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#161616;spacing=0;strokeColor=none;fillColor=none;fontSize=48;fontStyle=0;" vertex="1" parent="measurement">
+          <mxGeometry x="15" y="92" width="540" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="decision" value="Check d" style="html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#161616;strokeWidth=5;shadow=0;glass=0;gradientColor=none;shape=rhombus;fillColor=#FFFFFF;strokeColor=#343A3F;fontSize=42;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="405.0" y="312.5" width="250" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="adjustment" value="Adjust the&#10;same setup" style="html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#161616;strokeWidth=5;shadow=0;glass=0;gradientColor=none;rounded=1;absoluteArcSize=1;fillColor=#F9F0DA;strokeColor=#775500;fontSize=40;fontStyle=1;arcSize=30;" vertex="1" parent="1">
+          <mxGeometry x="105.0" y="612.5" width="300" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="terminal" value="Accept result&#10;and stop" style="html=0;whiteSpace=nowrap;align=center;verticalAlign=middle;fontFamily=Arial;fontColor=#161616;strokeWidth=5;shadow=0;glass=0;gradientColor=none;rounded=1;arcSize=145;absoluteArcSize=1;fillColor=#D1DDEA;strokeColor=#004488;fontSize=40;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="635.0" y="612.5" width="320" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="measurement-to-decision" value="" style="edgeStyle=none;rounded=0;curved=0;html=0;endArrow=block;endFill=1;endSize=16;startArrow=none;fontFamily=Arial;fontSize=45;fontColor=#161616;fontStyle=0;labelBackgroundColor=none;labelBorderColor=none;strokeColor=#343A3F;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;strokeWidth=6;" edge="1" parent="1" source="measurement" target="decision">
+          <mxGeometry x="0" y="0" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="decision-over-tolerance" value="d &gt; tolerance" style="edgeStyle=none;rounded=0;curved=0;html=0;endArrow=block;endFill=1;endSize=16;startArrow=none;fontFamily=Arial;fontSize=45;fontColor=#161616;fontStyle=0;labelBackgroundColor=none;labelBorderColor=none;strokeColor=#775500;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;strokeWidth=6;" edge="1" parent="1" source="decision" target="adjustment">
+          <mxGeometry x="-1" y="0" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="255.0" y="427.5" />
+            </Array>
+            <mxPoint x="-150" y="-62" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="decision-within-tolerance" value="d ≤ tolerance" style="edgeStyle=none;rounded=0;curved=0;html=0;endArrow=block;endFill=1;endSize=16;startArrow=none;fontFamily=Arial;fontSize=45;fontColor=#161616;fontStyle=0;labelBackgroundColor=none;labelBorderColor=none;strokeColor=#004488;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;strokeWidth=6;" edge="1" parent="1" source="decision" target="terminal">
+          <mxGeometry x="-1" y="0" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="795.0" y="427.5" />
+            </Array>
+            <mxPoint x="140" y="-62" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="adjustment-to-measurement" value="" style="edgeStyle=none;rounded=0;curved=0;html=0;endArrow=block;endFill=1;endSize=16;startArrow=none;fontFamily=Arial;fontSize=45;fontColor=#161616;fontStyle=0;labelBackgroundColor=none;labelBorderColor=none;strokeColor=#775500;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeWidth=6;" edge="1" parent="1" source="adjustment" target="measurement">
+          <mxGeometry x="0" y="0" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="45.0" y="685.0" />
+              <mxPoint x="45.0" y="132.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
