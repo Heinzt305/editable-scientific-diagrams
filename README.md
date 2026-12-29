@@ -12,7 +12,7 @@ The default workflow uses a controller and separate production and science agent
 
 **Release status** — Unreleased. The planned first ordinary stable Release is **v0.1.0**, an early development version, not a prerelease. Methods, configuration, cases and collaboration may change; verify scientific accuracy and visual meaning before research use.
 
-Project addresses: [source and Issues](https://github.com/Heinzt305/editable-scientific-diagrams) · [Releases](https://github.com/Heinzt305/editable-scientific-diagrams/releases). The public repository and assets have not been deployed yet. Use a local source copy until publication; see [installation](docs/install.md).
+Project addresses: [source and Issues](https://github.com/Heinzt305/editable-scientific-diagrams) · [Releases](https://github.com/Heinzt305/editable-scientific-diagrams/releases). Source code, Issues and pull requests are open. Clone the repository or download a source archive from its Code menu. No ordinary stable Release or installation attachments have been published yet; use the source installation route until publication. See [installation](docs/install.md).
 
 ## Selected final figures
 

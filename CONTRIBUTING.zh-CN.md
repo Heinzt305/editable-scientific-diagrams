@@ -39,4 +39,4 @@
 
 ## 仓库与本地验证
 
-公开源码及反馈目标为 [Heinzt305/editable-scientific-diagrams](https://github.com/Heinzt305/editable-scientific-diagrams)，当前尚待部署。反馈统一走公开 Issue，使用最小脱敏复现。源码保留四份工作流定义，但仓库 Actions 暂停，不要求 Actions 状态检查。提交审查前，按影响在本地运行 `python -B -m unittest discover -s tests` 及 `python -B scripts/validate_public.py skill`、`gallery`、`package`。自动检查不能代替人工审阅及合并授权。
+公开源码及反馈入口为 [Heinzt305/editable-scientific-diagrams](https://github.com/Heinzt305/editable-scientific-diagrams)。源码、Issue 和 PR 已开放，贡献不必等待正式 Release。反馈统一走公开 Issue，使用最小脱敏复现。源码保留四份工作流定义，但仓库 Actions 暂停，不要求 Actions 状态检查。提交审查前，按影响在本地运行 `python -B -m unittest discover -s tests` 及 `python -B scripts/validate_public.py skill`、`gallery`、`package`。自动检查不能代替人工审阅及合并授权。

@@ -12,7 +12,7 @@
 
 **发布状态：未发布。** 首发目标 **v0.1.0** 为早期开发阶段的普通正式 Release，非预发布。方法、配置、案例与协作方式仍会调整；正式科研使用前应复核科学准确性与图面表达。
 
-项目地址：[源码与 Issue](https://github.com/Heinzt305/editable-scientific-diagrams) · [Releases](https://github.com/Heinzt305/editable-scientific-diagrams/releases)。公开仓库和附件尚未部署，发布前使用本地源码副本；参见[安装指南](docs/install.zh-CN.md)。
+项目地址：[源码与 Issue](https://github.com/Heinzt305/editable-scientific-diagrams) · [Releases](https://github.com/Heinzt305/editable-scientific-diagrams/releases)。源码、Issue 和 PR 已开放，可克隆仓库或从 Code 菜单下载源码归档。普通正式 Release 和安装附件尚未发布，发布前使用源码安装方式；参见[安装指南](docs/install.zh-CN.md)。
 
 ## 最终成图展示
 
