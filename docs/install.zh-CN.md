@@ -7,9 +7,9 @@ Codex 与 Antigravity 使用同一个 Skill 目录。本地源码副本即可使
 | 方式 | 操作 | 当前可用性 |
 | --- | --- | --- |
 | 本地源码 | 使用已有的完整源码副本，将 Skill 目录复制到宿主的 Skill 路径。 | 有本地副本即可使用。 |
-| Release ZIP | 有正式发布后，解压其中唯一的 `editable-scientific-diagrams/` 根目录，将其作为 Skill 目录。 | 计划中，尚无已发布的 Release ZIP。 |
-| 源码 ZIP | 源码仓库公开后，解压并定位含 `SKILL.md` 的根目录。外层目录名可能带分支名。复制或改名为 `editable-scientific-diagrams`，供宿主发现。 | 公开下载待上线。 |
-| Git 克隆 | 源码仓库公开后，使用公布的克隆地址。可以保留开发工作树并把完整副本放入宿主的 Skill 路径，也可按使用意图克隆到该路径。 | 尚待部署，目标地址见下文。 |
+| Release ZIP | 普通正式 Release 发布后，解压其中唯一的 `editable-scientific-diagrams/` 根目录，将其作为 Skill 目录。 | 暂不可用，尚无已发布的 Release ZIP 或安装附件。 |
+| 源码 ZIP | 从公开仓库的 Code 菜单下载源码 ZIP，解压并定位含 `SKILL.md` 的根目录。外层目录名可能带分支名。复制或改名为 `editable-scientific-diagrams`，供宿主发现。 | 已可下载。这是源码归档，不是精简安装 ZIP。 |
+| Git 克隆 | 使用下文公开仓库的克隆地址。可以保留开发工作树并把完整副本放入宿主的 Skill 路径，也可按使用意图克隆到该路径。 | 已可克隆。 |
 
 ## 依赖
 
@@ -32,10 +32,10 @@ Codex 与 Antigravity 使用同一个 Skill 目录。本地源码副本即可使
 
 ## 官方分发与安装
 
-公开目标为 [https://github.com/Heinzt305/editable-scientific-diagrams](https://github.com/Heinzt305/editable-scientific-diagrams)，源码、Issue 和 Release 尚待部署。发布后从 [Releases](https://github.com/Heinzt305/editable-scientific-diagrams/releases)选择普通正式版本。三件自制附件为 `editable-scientific-diagrams-0.1.0.zip`、`catalog.json`、`SHA256SUMS.txt`。GitHub 自动生成的源码归档含开发文件及仓库包装目录，与精简安装 ZIP 不同。
+公开仓库为 [https://github.com/Heinzt305/editable-scientific-diagrams](https://github.com/Heinzt305/editable-scientific-diagrams)，源码、Issue 和 PR 已开放，源码 ZIP 下载和 Git 克隆现已可用。普通正式 Release 和安装附件尚未发布。v0.1.0 发布后，从 [Releases](https://github.com/Heinzt305/editable-scientific-diagrams/releases)选择该普通正式版本。届时三件自制附件为 `editable-scientific-diagrams-0.1.0.zip`、`catalog.json`、`SHA256SUMS.txt`。GitHub 已可下载的源码归档含开发文件及仓库包装目录，与精简安装 ZIP 不同。
 
-手动安装时，先依据 `SHA256SUMS.txt` 核对 ZIP 与目录文件，再解压单根 `editable-scientific-diagrams/`，确认 `SKILL.md` 直接位于其中。选择未占用的宿主发现目录；已有安装及其修改单独备份，不合并覆盖。让 Codex 或 Antigravity 重载并在新对话中按上文验收。也可用自然语言请宿主说明并执行安装，指定目标并确认范围，保留已有成果。
+Release ZIP 发布后手动安装时，先依据 `SHA256SUMS.txt` 核对 ZIP 与目录文件，再解压单根 `editable-scientific-diagrams/`，确认 `SKILL.md` 直接位于其中。选择未占用的宿主发现目录；已有安装及其修改单独备份，不合并覆盖。让 Codex 或 Antigravity 重载并在新对话中按上文验收。也可用自然语言请宿主说明并执行安装，指定目标并确认范围，保留已有成果。
 
 源码 ZIP 或 Git 克隆使用仓库 Code 菜单或 `git clone https://github.com/Heinzt305/editable-scientific-diagrams.git`，将完整源码根复制到宿主识别的 `editable-scientific-diagrams` 目录。Git 工作树按 Git 流程更新，不能用 ZIP 更新器覆盖。
 
-脚本安装先把 `scripts/update_skill.py` 复制到安装目录外，用 `python -B ./update_skill.py install --install-dir <选定父目录>/editable-scientific-diagrams --source github --version 0.1.0` 预览。父目录须已存在且位于 Git 工作树之外。核对目标与范围后再加 `--apply`。脚本只安装 Skill 文件，不安装依赖或改宿主配置；拒绝占用的未受管目标，可核实后接管或另选目录。参见[升级与恢复](upgrade.zh-CN.md)。
+普通正式 Release 及其配套附件发布后，才能使用脚本安装：先把 `scripts/update_skill.py` 复制到安装目录外，用 `python -B ./update_skill.py install --install-dir <选定父目录>/editable-scientific-diagrams --source github --version 0.1.0` 预览。父目录须已存在且位于 Git 工作树之外。核对目标与范围后再加 `--apply`。脚本只安装 Skill 文件，不安装依赖或改宿主配置；拒绝占用的未受管目标，可核实后接管或另选目录。参见[升级与恢复](upgrade.zh-CN.md)。
