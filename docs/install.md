@@ -7,7 +7,7 @@ The same Skill directory works with Codex and Antigravity. A local source copy i
 | Route | How to use it | Availability |
 | --- | --- | --- |
 | Local source | Use a complete source copy supplied to you. Copy the Skill directory to your host's skill location. | Available with a local copy. |
-| Release ZIP | After an ordinary stable Release is published, extract its single `editable-scientific-diagrams/` directory and use it as the Skill directory. | Not yet available. No Release ZIP or installation attachments are published. |
+| Release ZIP | Select a published ordinary stable Release, extract its single `editable-scientific-diagrams/` directory and use it as the Skill directory. | Available when the selected Release includes its matching installation attachments. |
 | Source ZIP | Download the source ZIP from the public repository's Code menu, extract it and locate the root containing `SKILL.md`. The ZIP wrapper may include a branch name. Copy or rename the directory to `editable-scientific-diagrams` for host discovery. | Available now. This is a source archive, not the slim installation ZIP. |
 | Git clone | Use the public repository's clone URL below. Keep your checkout for development and use a complete copy at the host's skill location, or clone directly into the recognized location if you intend to use that checkout there. | Available now. |
 
@@ -32,7 +32,7 @@ The documented support scope is Windows. Host, tool, and dependency availability
 
 ## Official distribution and installation
 
-The public repository is [https://github.com/Heinzt305/editable-scientific-diagrams](https://github.com/Heinzt305/editable-scientific-diagrams), with source code, Issues and pull requests open. Source ZIP downloads and Git cloning are available now. No ordinary stable Release or installation attachments have been published. Once v0.1.0 is published, choose its ordinary stable Release from [Releases](https://github.com/Heinzt305/editable-scientific-diagrams/releases). The three custom attachments will be `editable-scientific-diagrams-0.1.0.zip`, `catalog.json`, and `SHA256SUMS.txt`. GitHub's available source archives contain development files and a repository wrapper; they are different from the slim installation ZIP.
+The public repository is [https://github.com/Heinzt305/editable-scientific-diagrams](https://github.com/Heinzt305/editable-scientific-diagrams), with source code, Issues and pull requests open. Source ZIP downloads and Git cloning are available. For a Release installation, choose a published ordinary stable version with matching attachments from [Releases](https://github.com/Heinzt305/editable-scientific-diagrams/releases). For v0.1.0 the three custom attachments are `editable-scientific-diagrams-0.1.0.zip`, `catalog.json`, and `SHA256SUMS.txt`. GitHub source archives contain development files and a repository wrapper; they are different from the slim installation ZIP.
 
 For manual Release ZIP installation after publication, verify the ZIP and catalog against `SHA256SUMS.txt`, extract the single `editable-scientific-diagrams/` root, and confirm `SKILL.md` lies directly inside it. Select an unoccupied host discovery directory. Keep an existing installation and its changes as a separate backup; do not merge the extracted files over it. Ask Codex or Antigravity to reload in a new conversation and follow the verification steps above. You may ask the host to explain and carry out these steps with your chosen target; it must confirm scope and preserve existing work.
 

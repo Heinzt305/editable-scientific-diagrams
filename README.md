@@ -10,9 +10,9 @@ Create, redesign, review, and maintain editable scientific diagrams for papers a
 
 The default workflow uses a controller and separate production and science agents as needed. Explicit single-agent use is available when the task permits it. For new or restructured figures, work pauses before drafting if the authorized gallery has no relevant viewable example. You can authorize a [local gallery](docs/external-gallery.md) with a suitable case.
 
-**Release status** — Unreleased. The planned first ordinary stable Release is **v0.1.0**, an early development version, not a prerelease. Methods, configuration, cases and collaboration may change; verify scientific accuracy and visual meaning before research use.
+**Distribution and version** — Source code is available. The Releases page below records published ordinary stable versions and their installation assets. v0.1.0 uses the ordinary stable Release format, not a prerelease, and is early development. Methods, configuration, cases and collaboration may change; verify scientific accuracy and visual meaning before research use.
 
-Project addresses: [source and Issues](https://github.com/Heinzt305/editable-scientific-diagrams) · [Releases](https://github.com/Heinzt305/editable-scientific-diagrams/releases). Source code, Issues and pull requests are open. Clone the repository or download a source archive from its Code menu. No ordinary stable Release or installation attachments have been published yet; use the source installation route until publication. See [installation](docs/install.md).
+Project addresses: [source and Issues](https://github.com/Heinzt305/editable-scientific-diagrams) · [Releases](https://github.com/Heinzt305/editable-scientific-diagrams/releases). Source code, Issues and pull requests are open. Clone the repository or download a source archive from its Code menu. For a Release installation, select a version that is actually published with its matching installation attachments. See [installation](docs/install.md).
 
 ## Selected final figures
 

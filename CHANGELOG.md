@@ -2,9 +2,13 @@
 
 [简体中文](CHANGELOG.zh-CN.md)
 
-All notable changes to **Editable Scientific Diagrams** will be documented in this file. Public release versions will be assigned upon release.
+Changes are grouped by version. Publication status and release dates are recorded on [GitHub Releases](https://github.com/Heinzt305/editable-scientific-diagrams/releases).
 
 ## Unreleased
+
+Changes after the initial version will be recorded here.
+
+## Initial version · v0.1.0
 
 ### Added
 - Bilingual Windows installation, upgrade and contribution guides, with a standalone install ZIP builder and a user-invoked updater. The updater can check a trusted catalog, install or select a stable version, and restore the previous installation.
@@ -23,6 +27,6 @@ All notable changes to **Editable Scientific Diagrams** will be documented in th
 ### Retained
 - Complete four-stage, three-step scientific diagram methodology (meaning separation, expression responsibilities and evidence approach, case viewing, nested blank layout reference, layout-guided draft and user direction approval, editable draw.io reconstruction, route/color/appearance polishing, semantic `p02` role palettes, matched-width native comparison, quality blocking gates, and isolated export/math/check helpers).
 
-The planned first release supports Windows in Codex and Antigravity. Check live host capabilities and tool permissions for the current task. See [installation](docs/install.md), [upgrades](docs/upgrade.md), and [upstream attribution](NOTICE.md).
+The initial version targets Windows in Codex and Antigravity. Check live host capabilities and tool permissions for the current task. See [installation](docs/install.md), [upgrades](docs/upgrade.md), and [upstream attribution](NOTICE.md).
 
-- Prepare the early-development v0.1.0 ordinary Release, explicit official GitHub source, safe asset redirects, bilingual installation and public Issue feedback. Publication is pending.
+- Provide the early-development v0.1.0 distribution format, explicit official GitHub source, safe asset redirects, bilingual installation and public Issue feedback. Consult GitHub Releases for publication and downloadable assets.
