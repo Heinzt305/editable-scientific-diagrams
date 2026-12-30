@@ -4,7 +4,7 @@
 
 ## 更新稳定版 ZIP 安装
 
-包内提供[独立更新器](../scripts/update_skill.py)。官方源见下文，公开下载尚待上线。日常制图使用本地文件，只有主动使用 `--source github`、可信本地目录文件或直连 HTTPS 目录地址时，更新器才读取对应来源。本地目录文件与同级 ZIP 可离线使用。校验和用于核对 ZIP 与目录记录是否相符，使用前请确认目录发布方可信。
+包内提供[独立更新器](../scripts/update_skill.py)。官方 GitHub 源见下文，须有已发布的普通正式 Release 及配套目录和附件；直连 HTTPS 和离线目录继续支持。日常制图使用本地文件，只有主动使用 `--source github`、可信本地目录文件或直连 HTTPS 目录地址时，更新器才读取对应来源。本地目录文件与同级 ZIP 可离线使用。校验和用于核对 ZIP 与目录记录是否相符，使用前请确认目录发布方可信。
 
 先完成或暂停进行中的任务。从完整源码或已解压的安装 ZIP 中，将 `scripts/update_skill.py` 复制到 Skill 目录之外，再在工作区用 Python 3.8+ 运行该副本。将 `$install` 设为目标安装目录、`$catalog` 设为获准的版本目录文件。目标父目录须已存在。
 
@@ -37,6 +37,6 @@ python -B ./update_skill.py rollback --install-dir "$install" --apply
 
 ## 官方 GitHub Release 源
 
-`--source github` 只选择 `https://github.com/Heinzt305/editable-scientific-diagrams`。当前尚待发布，上线前会报告来源不可用。不带 `--version` 时读取 GitHub 最新已发布的普通正式版本，排除草稿与预发布；`--version 0.1.0` 固定对应标签。目录文件和配套附件绑定同一 Release，核验文件名、版本、大小及摘要。只接受 HTTPS 与官方 GitHub 附件 CDN，逐跳检查并限制跳转次数。普通直连 HTTPS 目录仍拒绝跳转，本地目录继续支持离线。
+`--source github` 只选择 `https://github.com/Heinzt305/editable-scientific-diagrams`。没有匹配的已发布普通正式 Release 时，报告来源不可用。不带 `--version` 时读取 GitHub 最新已发布的普通正式版本，排除草稿与预发布；`--version 0.1.0` 固定对应标签。目录文件和配套附件绑定同一 Release，核验文件名、版本、大小及摘要。只接受 HTTPS 与官方 GitHub 附件 CDN，逐跳检查并限制跳转次数。普通直连 HTTPS 目录仍拒绝跳转，本地目录继续支持离线。
 
 主动要求查更时运行 `python -B ./update_skill.py check --install-dir "$install" --source github`，只报告版本与范围，不改变安装。安装或更新先预览对应命令，经授权后才加 `--apply`。日常启动、绘图与本地环境检查不会自动联网查更。首次跨版本升级及回滚先用本地模拟验证，真实在线跨版本验收等待后续有价值的正式版本。

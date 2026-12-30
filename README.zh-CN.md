@@ -10,9 +10,9 @@
 
 默认由主控按需调度独立的生产与科学角色。任务允许时，可以明确选择单代理。新建或重构表达时，若获准图库中没有可实看的匹配案例，流程停在草稿之前。你可以授权含有合适案例的[本地图库](docs/external-gallery.zh-CN.md)。
 
-**发布状态：未发布。** 首发目标 **v0.1.0** 为早期开发阶段的普通正式 Release，非预发布。方法、配置、案例与协作方式仍会调整；正式科研使用前应复核科学准确性与图面表达。
+**分发与版本**：源码已开放。普通正式版本及安装附件的实际发布情况以下方 Releases 页面为准。v0.1.0 采用普通正式 Release 格式，非预发布，属于早期开发阶段。方法、配置、案例与协作方式仍会调整；正式科研使用前应复核科学准确性与图面表达。
 
-项目地址：[源码与 Issue](https://github.com/Heinzt305/editable-scientific-diagrams) · [Releases](https://github.com/Heinzt305/editable-scientific-diagrams/releases)。源码、Issue 和 PR 已开放，可克隆仓库或从 Code 菜单下载源码归档。普通正式 Release 和安装附件尚未发布，发布前使用源码安装方式；参见[安装指南](docs/install.zh-CN.md)。
+项目地址：[源码与 Issue](https://github.com/Heinzt305/editable-scientific-diagrams) · [Releases](https://github.com/Heinzt305/editable-scientific-diagrams/releases)。源码、Issue 和 PR 已开放，可克隆仓库或从 Code 菜单下载源码归档。使用 Release 安装方式时，选择已经实际发布且具有配套安装附件的版本；参见[安装指南](docs/install.zh-CN.md)。
 
 ## 最终成图展示
 
